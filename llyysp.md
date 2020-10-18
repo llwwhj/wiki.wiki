@@ -4,4 +4,4 @@
 
 [点击进入最新地址1](https://llyysp.xyz)
 
-[点击进入最新地址2](https://llyysp.xyz)
+[点击进入最新地址2](https://llyysp.top)
