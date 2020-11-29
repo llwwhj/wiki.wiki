@@ -1,6 +1,6 @@
 # 干物の女发布页
 ### 牢记永久发布网址： ganwunv.cc
-### 或者保存本网页
+### 保存本网页 建议截图
 
 [点击进入最新地址2   ganwunv.top](https://ganwunv.top)
 
