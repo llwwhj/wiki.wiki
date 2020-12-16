@@ -4,4 +4,6 @@
 
 [点击进入最新地址1](https://zhuarourou.xyz)
 
-[点击进入最新地址2](https://zhuarourou.xyz)
+[点击进入最新地址2](https://zhuarourou1.xyz)
+
+[点击进入最新地址3](https://zhuarourou2.xyz)
