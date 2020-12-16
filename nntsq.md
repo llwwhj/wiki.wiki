@@ -4,4 +4,6 @@
 
 [点击进入最新地址1](https://nntsq.xyz)
 
-[点击进入最新地址2](https://nntsq.xyz)
+[点击进入最新地址2](https://nntsq1.xyz)
+
+[点击进入最新地址2](https://nntsq2.xyz)
