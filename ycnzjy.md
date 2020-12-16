@@ -4,4 +4,6 @@
 
 [点击进入最新地址1](https://ycnzjy.xyz)
 
-[点击进入最新地址2](https://ycnzjy.xyz)
+[点击进入最新地址2](https://ycnzjy1.xyz)
+
+[点击进入最新地址3](https://ycnzjy2.xyz)
